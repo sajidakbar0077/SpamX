@@ -1,4 +1,4 @@
-package com.kaamio
+package com.SpamX
 
 import android.app.Application
 import com.facebook.react.PackageList

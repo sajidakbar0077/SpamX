@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "KaamIO.app"
-               BlueprintName = "KaamIO"
-               ReferencedContainer = "container:KaamIO.xcodeproj">
+               BuildableName = "SpamX.app"
+               BlueprintName = "SpamX"
+               ReferencedContainer = "container:SpamX.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "KaamIOTests.xctest"
-               BlueprintName = "KaamIOTests"
-               ReferencedContainer = "container:KaamIO.xcodeproj">
+               BuildableName = "SpamXTests.xctest"
+               BlueprintName = "SpamXTests"
+               ReferencedContainer = "container:SpamX.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "KaamIO.app"
-            BlueprintName = "KaamIO"
-            ReferencedContainer = "container:KaamIO.xcodeproj">
+            BuildableName = "SpamX.app"
+            BlueprintName = "SpamX"
+            ReferencedContainer = "container:SpamX.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "KaamIO.app"
-            BlueprintName = "KaamIO"
-            ReferencedContainer = "container:KaamIO.xcodeproj">
+            BuildableName = "SpamX.app"
+            BlueprintName = "SpamX"
+            ReferencedContainer = "container:SpamX.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

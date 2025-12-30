@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/Jost-Black.ttf",
+      "sha1": "9a2651629a589c28901bb88ce771d0957eeeb9ec"
+    },
+    {
+      "path": "src/assets/fonts/Jost-Bold.ttf",
+      "sha1": "d112ee0361cb58be91c38161b0a8e43ff2cff827"
+    },
+    {
+      "path": "src/assets/fonts/Jost-Light.ttf",
+      "sha1": "e532c62121640abb1b764f6ec54f7549a10e19f4"
+    },
+    {
+      "path": "src/assets/fonts/Jost-Medium.ttf",
+      "sha1": "4a4abef46a165bc7468d240f70fdb948f12e97f7"
+    },
+    {
+      "path": "src/assets/fonts/Jost-Regular.ttf",
+      "sha1": "63de8f35a2b969d64b1e4012d26a38e8be1e01ae"
+    }
+  ]
+}
